@@ -1,0 +1,45 @@
+Chiffre d’affaires global
+
+Le chiffre d’affaires total est de 44 825 €.
+
+C’est le montant total gagné avec la vente de tous les produits dans toutes les régions.
+
+ Ventes par produit
+Produit A : 17 500 €
+Produit B : 15 825 €
+Produit C : 11 500 €
+
+
+
+Le Produit A est celui qui rapporte le plus d’argent.
+
+Le Produit B est en deuxième position.
+
+Le Produit C rapporte un peu moins, mais reste utile.
+
+On peut dire que le Produit A est le plus vendu.
+
+
+
+ Ventes par région
+Nord : 20 725 €
+Sud : 24 100 €
+
+
+
+La région Sud vend un peu plus que la région Nord.
+
+Cela veut dire qu’il y a plus de ventes ou des prix plus élevés dans le Sud.
+
+La région Nord reste aussi importante, mais un peu en dessous.
+
+
+Conclusion 
+
+Le total des ventes est bon (44 825 €).
+
+Le Produit A est le plus vendu.
+
+La région Sud fait un peu plus de ventes que le Nord.
+
+L’entreprise vend bien dans les deux régions, avec trois produits qui fonctionnent plutôt bien.
